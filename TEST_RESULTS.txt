@@ -1,0 +1,6 @@
+PASS: HTTP health, website served, unauthenticated access denied
+PASS: two registrations, save/read persistence, separate account data
+PASS: concurrent update conflict, invalid input rejected, CSRF header required
+PASS: logout, wrong password rejected, login, data retained
+PASS: Python compilation and JavaScript syntax (node --check).
+NOT TESTED: live PostgreSQL, Render deployment, full browser UI; Chromium navigation blocked by administrator. Local API tests used SQLite.
